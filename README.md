@@ -6,6 +6,7 @@ Tesorería es la oficina o despacho del tesorero, y el tesorero es la persona en
 
 Esta sala guarda estudios del dinero y de los activos. Un **activo** es un producto que se compra y se vende en un mercado. Cada informe reúne lo que dicen las fuentes abiertas, declara lo que no pudo comprobar y no recomienda comprar ni vender: informa, no aconseja operar.
 
+- [Trading Academy](md/261201_trading-academy.md) · [HTML](https://osmancitov.github.io/tesoreria/html/261201_trading-academy.html): Curso para aprender a operar con activos desde cero, lección a lección, con su índice por temas.
 - [Maneki-neko](md/261113_maneki-neko.md) · [HTML](https://osmancitov.github.io/tesoreria/html/261113_maneki-neko.html): El gato japonés de la patita levantada: su nombre, sus leyendas y su relación con la prosperidad de los comercios.
 - [Visual horse](md/261110_visual-horse.md) · [HTML](https://osmancitov.github.io/tesoreria/html/261110_visual-horse.html): Carrera de activos según el mínimo y el máximo de las últimas 24 horas, con datos en vivo de CoinGecko.
 - [Liquidez y estructura del mercado](md/261101_liquidez-y-estructura-del-mercado.md) · [HTML](https://osmancitov.github.io/tesoreria/html/261101_liquidez-y-estructura-del-mercado.html): Qué es la liquidez de un mercado, quién la sostiene y qué pasó en octubre de 1987, según Grossman y Miller.
