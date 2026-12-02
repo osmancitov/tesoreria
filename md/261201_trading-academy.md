@@ -123,9 +123,7 @@ El programa se ordena en ocho temas, de los fundamentos a los productos avanzado
 - Las griegas de las opciones
 - Fondos cotizados al contado y fondos cotizados de futuros: la diferencia
 
-## Fuente
-
-- [Fuente](https://www.binance.com/en/square/post/42827): el artículo original en el que se inspiró este curso.
+[Fuente](https://www.binance.com/en/square/post/42827)
 
 © 2026 Osmancito
 
