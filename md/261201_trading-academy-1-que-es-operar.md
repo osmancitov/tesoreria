@@ -28,6 +28,10 @@ Hay quien compra y vende varias veces en una hora, y quien compra y guarda duran
 
 Operar es comprar y vender activos. Se gana con la diferencia entre el precio de compra y el de venta, y se pierde cuando esa diferencia va en contra.
 
+## Fuente
+
+- [Fuente](https://www.binance.com/en/square/post/42827): el artículo original del que se destiló esta lección.
+
 © 2026 Osmancito
 
 [Menú](../html/261201_trading-academy.html) · [Tesorería](../tesoreria.html)
