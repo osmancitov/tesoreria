@@ -6,7 +6,7 @@
 
 Trading Academy es el curso de la Tesorería para aprender a operar con activos desde cero, lección a lección. Un **activo** es algo que tiene valor y que se puede comprar y vender, y **operar** es comprarlo y venderlo con la intención de ganar con el cambio de su precio.
 
-El programa se ordena en ocho temas, de los fundamentos a los productos avanzados. Cada lección publicada aparece con su enlace; en la página, los títulos en gris son los temas que aún no tienen su lección. Como todo lo de esta sala, el curso enseña a entender: informa y no recomienda comprar ni vender.
+El programa se ordena en ocho temas, de los fundamentos a los productos avanzados. Cada lección publicada aparece con su enlace; en la página, los títulos en gris aún no tienen su lección y enlazan al artículo original del que se destilarán. Como todo lo de esta sala, el curso enseña a entender: informa y no recomienda comprar ni vender.
 
 ## Fundamentos
 
